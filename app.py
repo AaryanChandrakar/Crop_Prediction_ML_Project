@@ -3,7 +3,8 @@ from flask import Flask, request, jsonify, render_template
 import pickle
 
 # Create flask app
-flask_app = Flask(__name__, template_folder='docs', static_folder='static')
+flask_app = Flask(__name__, template_folder='.', static_folder='static')
+
 
 model = pickle.load(open("model.pkl", "rb"))
 
